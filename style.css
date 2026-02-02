@@ -1,0 +1,174 @@
+*{
+   
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: blue;
+}
+
+.one {
+
+    margin-bottom: 10px;
+    padding: 5px;
+    padding-top: 30px;
+    background-color: rgb(2, 2, 124);
+    background-image: url(images.png);
+    color: white;
+    border: black;
+    display: inline-block;
+    border-style: solid;
+    height: 350px;
+    width: 300px;
+    margin-top: 10%;
+    border-radius: 20px;
+    animation: slideIn 0.3s ease-in-out;
+    text-align: center;
+    gap: 10%;
+  
+    animation: movecolors 0.3s infinite alternate;
+}
+@keyframes movecolors{
+    from{
+        background-position: 0% 50%;
+    }
+    to{
+        background-position: 100% 50%;
+    }
+}
+
+.two {
+    padding-top: 70px;
+        background-color: rgb(76, 76, 243);
+
+    color: white;
+    border: black;
+    display: inline-block;
+    border-style: solid;
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    animation: slideFromRight 0.3s ease-in-out;
+    text-align: center;
+}
+.two img{
+    height: fit-content;
+    width: fit-content;
+    background: transparent;
+}
+@keyframes slideFromRight {
+  from {
+    transform: translateX(10vw); 
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0); 
+    opacity: 1;
+  }
+}
+@keyframes slideIn {
+    from {
+        transform: translateX(-300px);
+    }
+
+    to {
+        transform: translateX(0%)
+    }
+}
+
+.one img {
+    height: 100%;
+    width: 100%;
+}
+
+div button {
+    padding: 10px;
+    margin-top: 130px;
+    transition: 0.3s;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+div button:hover {
+    background-color: rgb(255, 0, 157);
+    color: black;
+    animation: ease-in;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .livin1 h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero h2 {
+        font-size: 48px;
+    }
+
+    .btn {
+        padding: 15px 30px;
+    }
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .btn {
+        padding: 12px 25px;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 90%;
+        font-size: 14px;
+    }
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-style: solid;
+    border-radius: 20px;
+}
+nav ul{
+    color: aqua;
+    margin-left: 10%;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+}
+nav li:hover{
+    background: orange;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 20px;
+    font-weight: bold;
+}
